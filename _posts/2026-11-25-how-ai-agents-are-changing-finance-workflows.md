@@ -28,7 +28,26 @@ In the benchmark presented during the session, agents succeeded about 61% of the
 
 ## AI agents in production
 
-Putting agents into everyday operations requires connecting them to business systems, defining their responsibilities, and evaluating their work through testing and human review.
+In **AI Agents in Production at a Regulated Fintech**, Rachiket Arya, Head of AI at Aspire, described how the company uses agents across compliance, customer onboarding, and software engineering. The hardest part, he explained, is making an agent’s work auditable. Before a prototype goes into production, the team defines which data it can access, what it can change, and who approves those permissions.
+
+### Three tiers of autonomy
+
+1. **Internal data.** Agents can read internal information through approved tools. Personal data stays out of prompts.
+2. **Customer data.** Agents can read customer records after the team masks personally identifiable information, completes an impact assessment, and obtains sign-off from Security and Compliance.
+3. **Writes and decisions.** Agents that change records or make decisions require decision logs, a switch that can stop the agent immediately, and recertification every six months.
+
+### How a workflow reaches production
+
+1. **Build.** Anyone at Aspire can prototype a workflow in n8n.
+2. **Justify.** The owner submits a governance form and explains the expected return on investment.
+3. **Publish.** Administrators approve publication, and a review bot triages proposed changes.
+4. **Review.** The team checks the return on investment regularly and retires workflows people no longer use.
+
+### Results from onboarding and engineering
+
+**Onboarding.** Aspire splits responsibility for the threshold that determines which cases can be approved automatically. Compliance owns **precision** and tracks how often automatic approvals are correct. Product owns **recall** and tracks how many eligible cases the system approves automatically, so customers avoid unnecessary manual reviews. Both teams have a say in where to set the threshold.
+
+**Engineering.** Aspire reported using **15+ agents** across its development lifecycle. Each repository has a brief for its agent. Agents draft bug fixes, and engineers decide whether to merge them. Arya reported that feedback loops that help agents recover from failures lifted autonomous ticket resolution to **90%+** and reduced the cost per run to **less than half its previous level**.
 
 ## ST Engineering AI Orchestration Platform
 
@@ -40,4 +59,4 @@ An AI orchestration platform coordinates agents, models, tools, and data so they
 
 In financial services, agentic AI can connect information gathering, analysis, and action across workflows, with accountability and controls built into each stage.
 
-*The remaining three session summaries are provisional.*
+*The ST Engineering and Agentic AI in FSI summaries are provisional.*
