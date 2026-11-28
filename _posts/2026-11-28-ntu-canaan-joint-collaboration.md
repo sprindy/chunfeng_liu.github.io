@@ -9,6 +9,8 @@ series: technology-it
 
 ## AI-native workflows
 
+![Input, Execution, Review, and Output, with feedback looping back to Execution and a path to revise success criteria at Input.]({{ '/assets/images/ntu-canaan/ai-native-workflows.webp' | relative_url }} "AI-native workflows")
+
 - AI performs well on well-defined tasks. Humans still need to set the direction and check throughout the work that the agent is pursuing the right objective.
 - One example was AI writing a working operating system from scratch. The broader question is how to redesign workflows so people and agents can work together more efficiently.
 - Preserve project data, decisions, and lessons from trial and error so work can continue when you switch models or try different versions of the same model.
