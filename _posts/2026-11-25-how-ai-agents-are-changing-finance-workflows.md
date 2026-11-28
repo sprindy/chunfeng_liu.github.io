@@ -7,17 +7,24 @@ series: finance-fintech
 
 ## When AI moves money
 
-What happens when a customer disputes a card payment? The session described two decisions that run on different clocks. A fraud model scores the transaction while the customer is paying. If the payment is put on hold, an agent can then investigate the case, gather the evidence and prepare it for a reviewer.
+**When AI Moves Money** explains how financial institutions can safely move from passive chatbots to AI agents that execute real transactions.
 
-**Which decisions belong in code?** An agent can read receipts, trace who owns a company or flag gaps in a claim. The payment system still enforces transaction limits, records both sides of each ledger entry and controls settlement. In the maker-checker approach shown at the event, one agent proposes an action and a second examines the evidence and challenges the recommendation. A reviewer can see where they disagree before authorising the next step.
+### The core problem
 
-**Where can teams use this first?** The speakers gave examples across three parts of financial services.
+In the benchmark presented during the session, agents succeeded about 61% of the time on a single run. Only about 25% of tasks succeeded across all eight trials. That reliability gap makes unconstrained AI unsafe for financial operations.
 
-- **Banking.** A change in a company registry can trigger a fresh customer check. An agent can trace the ownership change and prepare the evidence for an analyst.
-- **Insurance.** An agent can read a hospital bill and check the policy that was in force on the date of the loss. In the workflow shown, clear claims can be paid automatically, while a person reviews a proposed denial.
-- **Payments.** Once a disputed transaction is on hold, an agent can assemble the documents needed for a card-network dispute. That investigation can take place after the initial authorisation decision.
+### Four architectural rules
 
-**The challenge is consistency.** A successful demo shows what an agent can do once. For a payments team, the harder test is whether it applies the same rule every time. One way to test that is to replay the same disputed payment several times and check whether the system consistently holds it for review whenever the required evidence is missing.
+1. **Code Outside, AI Inside.** Keep core payment rails, ledgers, and sanctions checks in code. Use AI for bounded investigative tasks such as parsing bills or assembling dispute evidence.
+2. **Maker-Checker AI.** An Analyst agent builds the case. A separate Risk Critic challenges the recommendation and looks for blind spots before approval.
+3. **Auditable Memory.** Keep versioned operating procedures, read-only regulations, and time-stamped client facts separate so reviewers can reconstruct what the agent knew at the moment of a decision.
+4. **Runtime Traffic-Light Gates.** Screen every proposed action before execution. The session illustrated four outcomes. **AUTO** allows reversible actions under $250. **OBSERVE** adds live risk monitoring for actions under $2,500. **ESCALATE** requires human sign-off for actions over $10,000 or for suspicious activity reports. **DENY** blocks actions that breach the rules.
+
+### 90-day rollout plan
+
+- **Days 1–30 · Shadow Mode.** Run the agent in read-only mode and compare its recommendations with actual decisions.
+- **Days 31–60 · Human Co-Sign.** Require a person to approve each action and keep an audit log.
+- **Days 61–90+ · Capped Auto-Actions.** Allow the agent to act within preset limits and give operators a switch to stop automated actions immediately.
 
 ## AI agents in production
 
