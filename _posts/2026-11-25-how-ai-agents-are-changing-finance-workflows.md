@@ -15,6 +15,8 @@ Putting agents into everyday operations requires connecting them to business sys
 
 ## ST Engineering AI Orchestration Platform
 
+![ST Engineering presentation slide showing the Genie Studio AI orchestration platform]({{ '/assets/images/agentic-shift-finance/IMG_3091.jpg' | relative_url }})
+
 An AI orchestration platform coordinates agents, models, tools, and data so they can work together across enterprise workflows.
 
 ## Agentic AI in FSI
