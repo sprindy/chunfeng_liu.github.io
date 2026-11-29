@@ -5,6 +5,15 @@ series: finance-fintech
 ---
 ![Event poster for The Agentic Shift in Finance]({{ '/assets/images/agentic-shift-finance/poster.webp' | relative_url }})
 
+*Event recap by Chunfeng (Caleb) Liu*
+
+### Topics and speakers
+
+- **[When AI Moves Money](#when-ai-moves-money)** — Payment controls, maker-checker review, auditable records, and a 90-day rollout.
+- **[AI Agents in Production at a Regulated Fintech](#ai-agents-in-production)** — Rachiket Arya, Head of AI at Aspire, describes three tiers of autonomy and how Aspire reviews agents used in onboarding and engineering.
+- **[ST Engineering AI Orchestration Platform](#st-engineering-ai-orchestration-platform)** — ST Engineering’s Genie Studio connects models, agents, tools, and enterprise data in a shared workflow.
+- **[Agentic AI in FSI](#agentic-ai-in-fsi)** — Akash Kumar, Lead Solution Engineer, AI Application (FSI), Microsoft, shares his field perspective on moving from experiments to controlled financial workflows.
+
 ## When AI moves money
 
 **When AI Moves Money** explains how financial institutions can safely move from passive chatbots to AI agents that execute real transactions.
