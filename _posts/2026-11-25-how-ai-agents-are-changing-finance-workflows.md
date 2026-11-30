@@ -12,7 +12,7 @@ series: finance-fintech
 - **[When AI Moves Money](#when-ai-moves-money)** — Payment controls, maker-checker review, auditable records, and a 90-day rollout.
 - **[AI Agents in Production at a Regulated Fintech](#ai-agents-in-production)** — Rachiket Arya, Head of AI at Aspire, describes three tiers of autonomy and how Aspire reviews agents used in onboarding and engineering.
 - **[ST Engineering AI Orchestration Platform](#st-engineering-ai-orchestration-platform)** — ST Engineering’s Genie Studio connects models, agents, tools, and enterprise data in a shared workflow.
-- **[Agentic AI in FSI](#agentic-ai-in-fsi)** — Akash Kumar, Lead Solution Engineer, AI Application (FSI), Microsoft, shares his field perspective on moving from experiments to controlled financial workflows.
+- **[Agentic AI in FSI](#agentic-ai-in-fsi)** — Akash Kumar, Lead Solution Engineer for AI Applications in FSI at Microsoft, shares his field perspective on moving from experiments to controlled financial workflows.
 
 ## When AI moves money
 
@@ -66,6 +66,22 @@ An AI orchestration platform coordinates agents, models, tools, and data so they
 
 ## Agentic AI in FSI
 
-In financial services, agentic AI can connect information gathering, analysis, and action across workflows, with accountability and controls built into each stage.
+Akash Kumar, Lead Solution Engineer for AI Applications in FSI at Microsoft, described how financial institutions can move from early AI experiments to production systems that carry out work under defined controls.
 
-*The ST Engineering and Agentic AI in FSI summaries are provisional.*
+### Industry trajectory
+
+Kumar outlined three stages of adoption. Chat agents answer questions. Decision-support agents help people choose what to do next. With sufficient evidence and oversight, agents can complete an end-to-end task within limits set by the institution.
+
+### Five lessons from the field
+
+1. **Business first.** Choose a narrow, measurable outcome. Start by supporting human decisions and measure the cost of completing the whole business task, including token usage. Expand autonomy as evidence and trust grow: **Assist → Recommend → Act with approval → Act within bounds.**
+2. **Foundation first.** Establish a governed environment from day one, much like a cloud landing zone. Give agents only the permissions they need and access to trusted enterprise information. Provide isolated environments for testing, evaluate performance continuously, and make each step of the workflow observable.
+3. **From idea to value.** Integrating an agent into production and operating it over time account for much of the effort. Business and technology teams share responsibility for the outcome. Shared platforms help both teams carry work beyond an isolated, outsourced proof of concept.
+4. **Engineering reality.** Calling a language model is straightforward. Predictable behaviour depends on rules enforced in code and clear contracts for what each tool accepts and returns. Add specialist agents only when testing shows that they improve the result.
+5. **One team.** Include risk, security, and compliance specialists from the start. They help design the agent’s authority limits, identity controls, and audit records while the workflow is taking shape.
+
+### Core design principle
+
+Build for change. A modular architecture lets teams update models, tools, and controls independently so governance can evolve alongside the technology.
+
+*The ST Engineering summary is provisional.*
