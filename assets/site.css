@@ -338,6 +338,24 @@ h3 {
   text-decoration: none;
 }
 .practice-grid .card-action a:hover { text-decoration: underline; }
+.skills-grid article.practice-card-interactive {
+  padding: 0;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+.skills-grid article.practice-card-interactive:hover {
+  border-color: var(--blue);
+  background: var(--tint);
+}
+.practice-card-link {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  height: 100%;
+  padding: clamp(1.2rem, 2.5vw, 1.5rem);
+  text-decoration: none;
+  color: inherit;
+}
+.practice-card-link:hover h3 { color: var(--blue); }
 .practice-list {
   margin: 0;
   padding-inline-start: 1.15rem;
