@@ -24,7 +24,7 @@ layout: default
         <li>
           <a class="series-entry" href="{{ post.url | relative_url }}">
             {% if post.reading_label %}<span class="eyebrow">{{ post.reading_label | escape }}</span>{% endif %}
-            <span class="series-entry-title">{{ post.title | escape }}</span>
+            <span class="series-entry-title">{% if page.series == 'ai-jargon-101' %}{{ post.title | remove_first: 'AI Jargon 101 — Episode 5: ' | escape }}{% else %}{{ post.title | escape }}{% endif %}</span>
             {% if post.description %}<span class="series-entry-description">{{ post.description | escape }}</span>{% endif %}
           </a>
         </li>
