@@ -8,6 +8,8 @@ topic: Marketing
 
 Notes from *Navigating the Media Universe: Functions, Frameworks and what AI changes for marketers* by Rajesh Sheshadri (Nanyang Technological University).
 
+![Evolution of online retail from web storefronts through mobile, social and conversational commerce to agentic commerce.]({{ '/assets/images/evolution-of-online-retail.webp' | relative_url }})
+
 ## 1. The Whole System: 4 Functions and 1 Fixed Ceiling
 
 The media universe runs on four core functions:
