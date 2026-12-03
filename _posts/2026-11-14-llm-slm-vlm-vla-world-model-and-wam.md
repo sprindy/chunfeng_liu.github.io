@@ -1,5 +1,6 @@
 ---
 title: "AI Jargon 101 — Episode 3: LLM, SLM, VLM, VLA, World Model… and WAM."
+description: "A single red mug helps explain six model types, from language models that describe a task to action models that help a robot carry it out."
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-11-14 18:00:00 +0800

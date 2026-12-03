@@ -1,5 +1,6 @@
 ---
 title: "AI Jargon 101 — Episode 4: What actually makes a humanoid robot? 🤖"
+description: "A dancing humanoid shows how a robot’s body, sensors, AI, and motion controls work together to keep it balanced and moving."
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-11-14 18:01:00 +0800

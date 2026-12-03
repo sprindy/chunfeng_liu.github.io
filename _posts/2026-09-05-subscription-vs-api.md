@@ -1,5 +1,6 @@
 ---
 title: "AI Jargon 101 — Episode 1: Subscription vs API"
+description: "An AI subscription works like turning on a tap, while an API lets you build a pipeline that brings AI into your own app."
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-09-05 10:25:24 +0800
