@@ -8,6 +8,8 @@ permalink: /personal/water-sports/
 
 I enjoy swimming, surfing, paddleboarding, and kayaking. I also scuba dive and hold PADI Open Water Diver and Advanced Open Water Diver certifications.
 
+{% include perspective-figure.html src="/assets/images/personal/water-sports/surfing-heading-out.jpg" alt="Carrying a surfboard overhead while wading out into ocean waves" caption="Heading out into the surf" %}
+
 <div class="photo-grid">
   {% include perspective-figure.html src="/assets/images/personal/water-sports/paddleboarding.jpg" alt="Stand-up paddleboarding on calm tree-lined water" caption="Stand-up paddleboarding" %}
   {% include perspective-figure.html src="/assets/images/personal/water-sports/kayaking.jpg" alt="Paddling an Explorer K2 kayak on open water" caption="Kayaking" %}
