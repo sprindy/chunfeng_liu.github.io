@@ -1,6 +1,5 @@
 ---
 title: "AI Jargon 101 — Episode 2: Generative AI, Agentic AI, Physical AI… and AGI."
-description: "Writing a chair listing, comparing supplier quotes, and moving the chair illustrate three kinds of AI and raise a broader question about AGI."
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-11-14 17:59:00 +0800

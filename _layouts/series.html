@@ -23,17 +23,8 @@ layout: default
         {% else %}
         <li>
           <a class="series-entry" href="{{ post.url | relative_url }}">
-            {% if page.series == 'ai-jargon-101' and forloop.index <= 4 %}
-              <span class="eyebrow">AI Jargon 101 · Episode {{ post.episode | default: forloop.index }}</span>
-            {% elsif post.reading_label %}
-              <span class="eyebrow">{{ post.reading_label | escape }}</span>
-            {% endif %}
-            {% assign entry_title = post.title %}
-            {% if page.series == 'ai-jargon-101' and entry_title contains 'AI Jargon 101 — Episode ' %}
-              {% assign episode_prefix = entry_title | split: ':' | first | append: ':' %}
-              {% assign entry_title = entry_title | remove_first: episode_prefix | strip %}
-            {% endif %}
-            <span class="series-entry-title">{{ entry_title | escape }}</span>
+            {% if post.reading_label %}<span class="eyebrow">{{ post.reading_label | escape }}</span>{% endif %}
+            <span class="series-entry-title">{{ post.title | escape }}</span>
             {% if post.description %}<span class="series-entry-description">{{ post.description | escape }}</span>{% endif %}
           </a>
         </li>
