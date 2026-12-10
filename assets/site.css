@@ -358,7 +358,8 @@ h3 {
 .practice-card-link:hover h3 { color: var(--blue); }
 .practice-card-link h3 span { color: var(--blue); font-size: .92em; }
 .skills-grid article.hobby-card-water,
-.skills-grid article.hobby-card-racket {
+.skills-grid article.hobby-card-racket,
+.skills-grid article.hobby-card-other {
   min-height: 14.5rem;
 }
 .skills-grid article.hobby-card-water {
@@ -383,8 +384,20 @@ h3 {
     linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.78) 50%, rgba(255, 255, 255, 0.12) 100%),
     var(--surface) url("images/personal/racket-sports.jpg") center bottom / cover no-repeat;
 }
+.skills-grid article.hobby-card-other {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.7) 46%, rgba(255, 255, 255, 0.1) 100%),
+    var(--surface) url("images/personal/other-interests.jpg") center 65% / cover no-repeat;
+}
+.skills-grid article.hobby-card-other:hover {
+  border-color: var(--blue);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.66) 44%, rgba(255, 255, 255, 0.04) 100%),
+    var(--surface) url("images/personal/other-interests.jpg") center 65% / cover no-repeat;
+}
 .skills-grid article.hobby-card-water p,
-.skills-grid article.hobby-card-racket p {
+.skills-grid article.hobby-card-racket p,
+.skills-grid article.hobby-card-other p {
   color: var(--ink);
   font-weight: 500;
   text-shadow: 0 1px 8px rgba(255, 255, 255, 0.95);
