@@ -356,6 +356,24 @@ h3 {
   color: inherit;
 }
 .practice-card-link:hover h3 { color: var(--blue); }
+.practice-card-link h3 span { color: var(--blue); font-size: .92em; }
+.skills-grid article.hobby-card-racket {
+  min-height: 14.5rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.93) 0%, rgba(255, 255, 255, 0.82) 52%, rgba(255, 255, 255, 0.2) 100%),
+    var(--surface) url("images/personal/racket-sports.jpg") center bottom / cover no-repeat;
+}
+.skills-grid article.hobby-card-racket:hover {
+  border-color: var(--blue);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.78) 50%, rgba(255, 255, 255, 0.12) 100%),
+    var(--surface) url("images/personal/racket-sports.jpg") center bottom / cover no-repeat;
+}
+.skills-grid article.hobby-card-racket p {
+  color: var(--ink);
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.95);
+}
 .practice-list {
   margin: 0;
   padding-inline-start: 1.15rem;
@@ -754,6 +772,7 @@ footer {
   .hero-portrait { aspect-ratio: 2 / 3; max-width: 320px; justify-self: center; }
   .skills-grid { grid-template-columns: minmax(0, 1fr); }
   .skills-grid article, .education-grid article { padding: 1.15rem; overflow-wrap: anywhere; }
+  .skills-grid article.practice-card-interactive { padding: 0; }
   .series a { min-height: 44px; }
   .prose { padding-block: 2rem; overflow-wrap: anywhere; }
   .prose h1, .perspective-article h1, .perspective-index h1 { font-size: clamp(1.85rem, 7.5vw, 2.45rem); line-height: 1.12; }

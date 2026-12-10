@@ -213,8 +213,18 @@ layout: default
 <section class="band" id="hobbies"><div class="wrap section split">
   <h2>Personal</h2>
   <div class="skills-grid">
-    <article><h3>Water sports</h3><p>I enjoy swimming, surfing, paddleboarding, and kayaking. I also scuba dive and hold PADI Open Water Diver and Advanced Open Water Diver certifications.</p></article>
-    <article><h3>Racket sports</h3><p>I play table tennis, pickleball, tennis, badminton, and squash. From 2021 to 2025, I organized a badminton club.</p></article>
+    <article class="practice-card-interactive">
+      <a class="practice-card-link" href="{{ '/personal/water-sports/' | relative_url }}">
+        <h3>Water sports <span aria-hidden="true">↗</span></h3>
+        <p>I enjoy swimming, surfing, paddleboarding, and kayaking. I also scuba dive and hold PADI Open Water Diver and Advanced Open Water Diver certifications.</p>
+      </a>
+    </article>
+    <article class="practice-card-interactive hobby-card-racket">
+      <a class="practice-card-link" href="{{ '/personal/racket-sports/' | relative_url }}">
+        <h3>Racket sports <span aria-hidden="true">↗</span></h3>
+        <p>I play table tennis, pickleball, tennis, badminton, and squash. From 2021 to 2025, I organized a badminton club.</p>
+      </a>
+    </article>
     <article><h3>Other interests</h3><p>I enjoy playing Frisbee, hiking, skiing, and skateboarding. I also enjoy photography.</p></article>
   </div>
 </div></section>
