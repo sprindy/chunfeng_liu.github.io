@@ -247,6 +247,7 @@ h3 {
   align-items: start;
 }
 .split > h2 { margin-bottom: 0; }
+.split-head { display: grid; gap: .6rem; }
 .intro { font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.48; margin-bottom: 1rem; }
 .section p:not(.eyebrow, .intro) { color: var(--muted); }
 .band { background: var(--tint); border-block: 1px solid var(--line); }
