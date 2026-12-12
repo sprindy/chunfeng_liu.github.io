@@ -1,8 +1,12 @@
 ---
 employer: TDK-InvenSense
 title: Delivering Qualcomm certification
+title_zh: 交付高通平台认证
 topic: TDK-InvenSense · Technical leadership
+topic_zh: TDK-InvenSense · 技术领导力
 description: Coordinating engineering, verification, and customer support to move sensor variants through Qualcomm’s certification process.
+description_zh: 协同研发、验证与客户支持团队，推动多款传感器型号通过高通平台认证。
+zh_include: zh/work/qualcomm-certification.md
 result: 3 Tier 1 and 20+ Tier 2 variants
 order: 2
 ---

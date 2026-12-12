@@ -1,11 +1,16 @@
 ---
 layout: article
 title: "AI in Perspective #3 — Click, Tap, Ask: Who Controls the Next Consumer Gateway?"
+title_zh: "AI 洞察与视角 #3 — 点击、轻触、提问：谁将掌控下一个消费级入口？"
 date: 2026-11-14 18:12:00 +0800
 series: ai-in-perspective
 topic: AI in Perspective
+topic_zh: "AI 洞察与视角"
 episode: 3
+reading_title_zh: "点击、轻触、提问：谁将掌控下一个消费级入口？"
 description: "As people move from browsers to apps to AI agents, who gets to become their first point of contact?"
+description_zh: "当人们从浏览器转向 App，再转向 AI 智能体，谁将成为用户接触数字世界的第一入口？"
+zh_include: zh/posts/2026-11-14-click-tap-ask.md
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

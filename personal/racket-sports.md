@@ -1,8 +1,12 @@
 ---
 layout: article
 title: Racket Sports
+title_zh: 球拍运动
 topic: Personal
+topic_zh: 个人生活
 description: Table tennis, pickleball, tennis, badminton, and squash.
+description_zh: 乒乓球、匹克球、网球、羽毛球与壁球。
+zh_include: zh/personal/racket-sports.md
 permalink: /personal/racket-sports/
 ---
 

@@ -1,6 +1,9 @@
 - name: AI Jargon 101
+  name_zh: AI 术语 101
   slug: ai-jargon-101
 - name: The Five-Layer AI Cake
+  name_zh: AI 五层架构蛋糕
   slug: five-layer-ai-cake
 - name: AI in Perspective
+  name_zh: AI 洞察与视角
   slug: ai-in-perspective

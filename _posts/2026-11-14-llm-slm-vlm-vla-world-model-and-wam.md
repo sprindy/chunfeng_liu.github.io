@@ -4,6 +4,10 @@ description: "A single red mug helps explain six model types, from language mode
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-11-14 18:00:00 +0800
+title_zh: "AI 术语 101 — 第 3 期：LLM、SLM、VLM、VLA、世界模型……还有 WAM。"
+description_zh: "用一个红色马克杯讲清六类 AI 模型：从描述任务的语言模型，到帮助机器人动手的动作模型。"
+topic_zh: "AI 术语 101"
+zh_include: "zh/posts/2026-11-14-llm-slm-vlm-vla-world-model-and-wam.md"
 ---
 
 More acronyms. But what do they actually mean?

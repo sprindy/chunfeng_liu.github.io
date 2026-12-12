@@ -1,13 +1,19 @@
 ---
 layout: article
 title: "AI Jargon 101 — Episode 5: What if we explained AI through The Matrix? 🕶️"
+title_zh: "AI 术语 101 — 第 5 期：用《黑客帝国》来理解 AI 会怎样？🕶️"
 date: 2026-11-14 18:02:00 +0800
 series: ai-jargon-101
 topic: AI Jargon 101
+topic_zh: "AI 术语 101"
 reading_layout: true
 reading_label: AI Jargon 101 · Episode 5
+reading_label_zh: "AI 术语 101 · 第 5 期"
 reading_title: "What if we explained AI through The Matrix? 🕶️"
+reading_title_zh: "用《黑客帝国》来理解 AI 会怎样？🕶️"
 description: "Neo’s missions offer a way to understand AI models, training, inference, RAG, MCP, skills, and agents."
+description_zh: "通过尼奥（Neo）的任务，轻松理解 AI 模型、训练、推理、RAG、MCP、Skills 与智能体（Agent）。"
+zh_include: zh/posts/2026-11-14-ai-through-the-matrix.md
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

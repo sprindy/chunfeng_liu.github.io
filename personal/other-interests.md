@@ -1,8 +1,12 @@
 ---
 layout: article
 title: Other Interests
+title_zh: 其他兴趣
 topic: Personal
+topic_zh: 个人生活
 description: Frisbee, hiking, skiing, skateboarding, and photography.
+description_zh: 飞盘、徒步、滑雪、滑板与摄影。
+zh_include: zh/personal/other-interests.md
 permalink: /personal/other-interests/
 ---
 

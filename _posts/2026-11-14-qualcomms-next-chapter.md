@@ -6,6 +6,11 @@ series: ai-in-perspective
 topic: AI in Perspective
 episode: 2
 description: "Can Qualcomm turn its strengths in mobile chips into an advantage across phones, wearables, and other edge AI devices?"
+title_zh: "AI 洞察与视角 #2 — 跨越尺度的 AI：高通的下一章"
+description_zh: "高通能否把在移动芯片上的优势，转化为覆盖手机、可穿戴设备及其他端侧 AI 设备的平台护城河？"
+topic_zh: "AI 洞察与视角"
+reading_title_zh: "跨越尺度的 AI：高通的下一章"
+zh_include: "zh/posts/2026-11-14-qualcomms-next-chapter.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

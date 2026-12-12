@@ -1,8 +1,12 @@
 ---
 layout: article
 title: Water Sports
+title_zh: 水上运动
 topic: Personal
+topic_zh: 个人生活
 description: Swimming, surfing, paddleboarding, kayaking, and scuba diving.
+description_zh: 游泳、冲浪、桨板、皮划艇与水肺潜水。
+zh_include: zh/personal/water-sports.md
 permalink: /personal/water-sports/
 ---
 

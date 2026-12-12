@@ -2,6 +2,9 @@
 title: How AI Is Transforming Software Engineering
 description: 20260822 Aumovio Agentic AI for RD
 series: technology-it
+title_zh: "AI 如何重塑软件工程"
+description_zh: "20260822 Aumovio 研发领域的 Agentic AI 实践"
+zh_include: "zh/posts/2026-11-25-how-ai-is-transforming-software-engineering.md"
 ---
 AI is changing how software teams define tasks, build solutions, and verify results. Reflecting on the AUMOVIO presentation slides, I see six practical changes.
 

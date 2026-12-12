@@ -1,13 +1,19 @@
 ---
 layout: article
 title: "AI Jargon 101 — Episode 9: Data Is the New Oil in the AI Era 🛢️"
+title_zh: "AI 术语 101 — 第 9 期：AI 时代，数据是新的石油 🛢️"
 date: 2026-11-14 18:06:00 +0800
 series: ai-jargon-101
 topic: AI Jargon 101
+topic_zh: "AI 术语 101"
 reading_layout: true
 reading_label: AI Jargon 101 · Episode 9
+reading_label_zh: "AI 术语 101 · 第 9 期"
 reading_title: "Data Is the New Oil in the AI Era 🛢️"
+reading_title_zh: "AI 时代，数据是新的石油 🛢️"
 description: "Where data comes from, how AI uses it, and how organizations can turn it into revenue or savings."
+description_zh: "数据从哪里来、AI 如何使用数据，以及企业如何将数据转化为营收增长或成本节约。"
+zh_include: zh/posts/2026-11-14-data-is-the-new-oil.md
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

@@ -1,8 +1,12 @@
 ---
 employer: TDK-InvenSense
 title: Scaling a Qualcomm sensor platform
+title_zh: 规模化构建高通传感器平台
 topic: TDK-InvenSense · Platform architecture
+topic_zh: TDK-InvenSense · 平台架构
 description: A modular driver architecture for onboarding more sensor variants on Qualcomm’s Sensor Execution Environment.
+description_zh: 面向高通传感器执行环境（SEE）的模块化驱动架构，加速多型号传感器适配。
+zh_include: zh/work/modular-sensor-platform.md
 result: About 50% less time to onboard a SKU
 order: 1
 ---

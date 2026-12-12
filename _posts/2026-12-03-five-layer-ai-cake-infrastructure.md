@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: The Five-Layer AI Cake · Layer 3
 reading_title: Infrastructure
 description: "What turns thousands of AI chips into one working system?"
+title_zh: "AI 五层架构蛋糕 — 第三层 | 基础设施"
+topic_zh: "AI 五层架构蛋糕"
+reading_label_zh: "AI 五层架构蛋糕 · 第三层"
+reading_title_zh: "基础设施"
+description_zh: "是什么将成千上万颗 AI 芯片整合成一套高效运转的系统？"
+zh_include: "zh/posts/2026-12-03-five-layer-ai-cake-infrastructure.md"
 ---
 
 **What turns thousands of AI chips into one working system?**

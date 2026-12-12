@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: The Five-Layer AI Cake · Layer 2
 reading_title: Chips
 description: "How computation, connection, and memory work together in AI accelerators."
+title_zh: "AI 五层架构蛋糕 — 第二层 | 芯片"
+topic_zh: "AI 五层架构蛋糕"
+reading_label_zh: "AI 五层架构蛋糕 · 第二层"
+reading_title_zh: "芯片"
+description_zh: "计算、互联与内存如何在 AI 加速器中协同工作。"
+zh_include: "zh/posts/2026-12-03-five-layer-ai-cake-chips.md"
 ---
 
 **When an AI assistant writes its next word, what are the chips actually doing?**
