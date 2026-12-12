@@ -4,6 +4,10 @@ description: "A dancing humanoid shows how a robot’s body, sensors, AI, and mo
 topic: AI Jargon 101
 series: ai-jargon-101
 date: 2026-11-14 18:01:00 +0800
+title_zh: "AI 术语 101 — 第 4 期：到底是什么构成了一台人形机器人？🤖"
+description_zh: "从一台会跳舞的人形机器人出发，看清本体、传感器、AI 与运动控制如何协同配合，让它保持平衡并流畅行动。"
+topic_zh: "AI 术语 101"
+zh_include: "zh/posts/2026-11-14-what-makes-a-humanoid-robot.md"
 ---
 
 Humanoid robots developed in China are showcasing skills such as dancing, running and coordinated movement—bringing together advances in robotics engineering, motion control and AI.

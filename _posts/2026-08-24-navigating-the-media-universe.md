@@ -1,9 +1,13 @@
 ---
 title: Navigating the Media Universe
+title_zh: "探索媒体宇宙"
 description: "20260824 · Functions, Frameworks and what AI changes for marketers"
+description_zh: "20260824 · 媒体系统的核心职能、分析框架，以及 AI 为营销人员带来的变革"
 date: 2026-08-24 12:00:00 +0800
 series: marketing
 topic: Marketing
+topic_zh: "市场营销"
+zh_include: zh/posts/2026-08-24-navigating-the-media-universe.md
 ---
 
 Notes from *Navigating the Media Universe: Functions, Frameworks and what AI changes for marketers* by Rajesh Sheshadri (Nanyang Technological University).

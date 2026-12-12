@@ -6,6 +6,11 @@ series: ai-in-perspective
 topic: AI in Perspective
 episode: 1
 description: "What turns an impressive AI demo into something customers can use and a business can sustain?"
+title_zh: "AI 洞察与视角 #1 — 从技术可行到商业可行"
+description_zh: "是什么把一个令人惊艳的 AI 演示，真正变成客户愿意使用、企业能够持续经营的产品？"
+topic_zh: "AI 洞察与视角"
+reading_title_zh: "从技术可行到商业可行"
+zh_include: "zh/posts/2026-11-14-technical-possibility-to-commercial-viability.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

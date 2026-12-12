@@ -6,6 +6,11 @@ series: ai-in-perspective
 topic: AI in Perspective
 episode: 4
 description: "How could World Labs’ spatial models help AMD connect simulation, robotics, and its computing platform?"
+title_zh: "AI 洞察与视角 #4 — AMD 为何想收购 World Labs：打造物理 AI 飞轮"
+topic_zh: "AI 洞察与视角"
+reading_title_zh: "AMD 为何想收购 World Labs：打造物理 AI 飞轮"
+description_zh: "World Labs 的空间模型将如何帮助 AMD 打通仿真、机器人与计算平台？"
+zh_include: "zh/posts/2026-11-14-why-amd-wants-world-labs.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

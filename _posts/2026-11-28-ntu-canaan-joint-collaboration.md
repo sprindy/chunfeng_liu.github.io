@@ -2,6 +2,9 @@
 title: "Intelligence at Scale: How AI Is Reshaping Industries, Organizations, and Governance"
 description: "20261113 NTU–CANAAN Joint Collaboration"
 series: technology-it
+title_zh: "规模化智能：AI 如何重塑产业、组织与治理"
+description_zh: "20261113 南洋理工大学（NTU）与嘉楠科技（CANAAN）联合交流活动"
+zh_include: "zh/posts/2026-11-28-ntu-canaan-joint-collaboration.md"
 ---
 
 **Speaker** Zhang Nangen, Founder, Board Chairman & CEO, CANAAN Creative Global Pte. Ltd.

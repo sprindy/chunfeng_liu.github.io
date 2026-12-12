@@ -1,9 +1,13 @@
 ---
 title: "AI Jargon 101 — Episode 2: Generative AI, Agentic AI, Physical AI… and AGI."
+title_zh: "AI 术语 101 — 第 2 期：生成式 AI、智能体 AI、物理 AI……以及 AGI"
 description: "Writing a chair listing, comparing supplier quotes, and moving the chair illustrate three kinds of AI and raise a broader question about AGI."
+description_zh: "写一把椅子的商品文案、对比供应商报价，以及把椅子搬到打包区——三个场景带你理解三种 AI，并延伸到 AGI。"
 topic: AI Jargon 101
+topic_zh: "AI 术语 101"
 series: ai-jargon-101
 date: 2026-11-14 17:59:00 +0800
+zh_include: zh/posts/2026-11-14-generative-ai-agentic-ai-physical-ai-and-agi.md
 ---
 
 In my last post, I used tap water and pipelines to explain AI subscriptions vs APIs. This time, let’s look at what AI can actually do.

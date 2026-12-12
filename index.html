@@ -4,35 +4,38 @@ layout: default
 <section class="wrap hero" id="about" aria-labelledby="profile-title">
   <div class="hero-top">
     <div class="hero-intro">
-      <p class="eyebrow">Profile</p>
-      <h1 id="profile-title">I’m an aspiring <span>AI leader</span> focused on digital and AI transformation.</h1>
+      <p class="eyebrow" data-i18n-zh="个人简介">Profile</p>
+      <h1 id="profile-title">
+        <span data-lang-block="en">I’m an aspiring <span>AI leader</span> focused on digital and AI transformation.</span>
+        <span data-lang-block="zh">我是一名致力于数字化与 AI 转型的<span>AI 领导者</span>。</span>
+      </h1>
       <div class="actions">
-        <a class="button" href="#work">Professional experience</a>
-        <a class="hero-link" href="#blog">Read Perspective →</a>
+        <a class="button" href="#work" data-i18n-zh="职业经历">Professional experience</a>
+        <a class="hero-link" href="#blog" data-i18n-zh="阅读深度视角 →">Read Perspective →</a>
       </div>
     </div>
-    <div class="hero-portrait" role="img" aria-label="Portrait of Chunfeng (Caleb) Liu"></div>
+    <div class="hero-portrait" role="img" aria-label="Portrait of Chunfeng (Caleb) Liu" data-aria-label-zh="刘春风 (Caleb) 肖像"></div>
   </div>
 
   <div class="hero-pillars">
     <div class="pillar-list">
       <article class="pillar-item">
-        <h3><a href="#blog">Business insights →</a></h3>
-        <p>As a Nanyang MBA candidate at NTU, I learn from professors, alumni and guest speakers how to use business frameworks to evaluate strategic decisions.</p>
+        <h3><a href="#blog" data-i18n-zh="商业洞察 →">Business insights →</a></h3>
+        <p data-i18n-zh="作为新加坡南洋理工大学（NTU）南洋 MBA 候选人，我向教授、校友及业界嘉宾学习，运用商业框架评估战略决策。">As a Nanyang MBA candidate at NTU, I learn from professors, alumni and guest speakers how to use business frameworks to evaluate strategic decisions.</p>
       </article>
       <article class="pillar-item">
-        <h3><a href="#practice">AI practice →</a></h3>
-        <p>I research AI infrastructure, learn from practitioners at AI events and apply what I learn through hands-on AI practice.</p>
+        <h3><a href="#practice" data-i18n-zh="AI 实践 →">AI practice →</a></h3>
+        <p data-i18n-zh="我持续研究 AI 基础设施，在各类 AI 行业活动中与一线实践者交流学习，并通过亲手实践将所学落地。">I research AI infrastructure, learn from practitioners at AI events and apply what I learn through hands-on AI practice.</p>
       </article>
       <article class="pillar-item">
-        <h3><a href="#work">IT skills →</a></h3>
-        <p>I bring 15 years in the technology industry, spanning software engineering, hardware and team leadership across IoT, mobile and automotive systems.</p>
+        <h3><a href="#work" data-i18n-zh="IT 技能 →">IT skills →</a></h3>
+        <p data-i18n-zh="我在科技行业拥有 15 年经验，涵盖物联网、移动终端与汽车系统领域的软件工程、硬件协同及团队管理。">I bring 15 years in the technology industry, spanning software engineering, hardware and team leadership across IoT, mobile and automotive systems.</p>
       </article>
     </div>
 
     <div class="hero-diagram-card">
       <svg class="hero-rings" viewBox="0 0 440 360" role="img" aria-labelledby="rings-title">
-        <title id="rings-title">AI leader at the intersection of business and strategic knowledge, AI practice, and IT skills</title>
+        <title id="rings-title" data-i18n-zh="商业与战略知识、AI 实践与 IT 技能交汇处的 AI 领导者">AI leader at the intersection of business and strategic knowledge, AI practice, and IT skills</title>
         <defs>
           <clipPath id="business-ring"><circle cx="152" cy="125" r="112"/></clipPath>
           <clipPath id="expertise-ring"><circle cx="288" cy="125" r="112"/></clipPath>
@@ -46,11 +49,17 @@ layout: default
           <circle cx="220" cy="235" r="112" clip-path="url(#expertise-ring)"/>
         </g>
         <g clip-path="url(#business-ring)"><circle cx="220" cy="235" r="112" fill="#c8e5ff" clip-path="url(#expertise-ring)"/></g>
-        <g text-anchor="middle" fill="#ffffff" font-family="DM Sans, system-ui, sans-serif" font-size="16" font-weight="600">
+        <g data-lang-block="en" text-anchor="middle" fill="#ffffff" font-family="DM Sans, system-ui, sans-serif" font-size="16" font-weight="600">
           <text x="116" y="96"><tspan x="116">Business and</tspan><tspan x="116" dy="21">strategic</tspan><tspan x="116" dy="21">knowledge</tspan></text>
           <text x="326" y="118">AI practice</text>
           <text x="220" y="282">IT skills</text>
           <text x="220" y="156" fill="#142548" font-size="17" font-weight="800"><tspan x="220">AI</tspan><tspan x="220" dy="20">leader</tspan></text>
+        </g>
+        <g data-lang-block="zh" text-anchor="middle" fill="#ffffff" font-family="DM Sans, PingFang SC, Microsoft YaHei, system-ui, sans-serif" font-size="16" font-weight="600">
+          <text x="116" y="108"><tspan x="116">商业与</tspan><tspan x="116" dy="23">战略知识</tspan></text>
+          <text x="326" y="118">AI 实践</text>
+          <text x="220" y="282">IT 技能</text>
+          <text x="220" y="156" fill="#142548" font-size="17" font-weight="800"><tspan x="220">AI</tspan><tspan x="220" dy="21">领导者</tspan></text>
         </g>
       </svg>
     </div>
@@ -59,110 +68,115 @@ layout: default
 
 <section class="wrap section" id="work">
   <div class="section-head">
-    <h2>Professional Experience</h2>
-    <p class="case-links"><a href="https://sg.linkedin.com/in/caleb-sprindy-chunfeng-liu-6a361011a">Full work experience on LinkedIn ↗</a></p>
+    <h2 data-i18n-zh="职业经历">Professional Experience</h2>
+    <p class="case-links"><a href="https://sg.linkedin.com/in/caleb-sprindy-chunfeng-liu-6a361011a" data-i18n-zh="在 LinkedIn 查看完整履历 ↗">Full work experience on LinkedIn ↗</a></p>
   </div>
   <div class="work-list">
     {% assign case_studies = site.work | sort: 'order' %}
     <article>
       <div class="work-meta">
         <h3>TDK-InvenSense</h3>
-        <p class="work-location">Shanghai, China</p>
+        <p class="work-location" data-i18n-zh="中国 · 上海">Shanghai, China</p>
         <div class="work-role">
-          <p class="role">System Software Manager</p>
-          <p class="work-date">Jan 2018 – Jun 2026</p>
+          <p class="role" data-i18n-zh="系统软件经理">System Software Manager</p>
+          <p class="work-date" data-i18n-zh="2018年1月 – 2026年6月">Jan 2018 – Jun 2026</p>
         </div>
       </div>
       <div class="work-body">
-        <p>Led sensor platform delivery across three regions. A modular Qualcomm SEE framework cut SKU onboarding time by 50%. CI and diagnostic routines reduced integration defects and debugging cycles by about 30%. Secured Qualcomm Tier 1 certification for three variants and Tier 2 certification for more than 20.</p>
-        <ul class="case-links">{% for study in case_studies %}{% if study.employer == 'TDK-InvenSense' %}<li><a href="{{ study.url | relative_url }}">{{ study.title | escape }} ↗</a></li>{% endif %}{% endfor %}</ul>
+        <p data-i18n-zh="领导跨三个区域的传感器平台交付。通过模块化高通 SEE 框架将新 SKU 适配周期缩短 50%；引入持续集成（CI）与自动化诊断流程，将集成缺陷与调试周期降低约 30%；成功为 3 款传感器型号取得高通 Tier 1 认证，并为 20 余款型号取得 Tier 2 认证。">Led sensor platform delivery across three regions. A modular Qualcomm SEE framework cut SKU onboarding time by 50%. CI and diagnostic routines reduced integration defects and debugging cycles by about 30%. Secured Qualcomm Tier 1 certification for three variants and Tier 2 certification for more than 20.</p>
+        <ul class="case-links">{% for study in case_studies %}{% if study.employer == 'TDK-InvenSense' %}<li><a href="{{ study.url | relative_url }}"{% if study.title_zh %} data-i18n-zh="{{ study.title_zh | escape }} ↗"{% endif %}>{{ study.title | escape }} ↗</a></li>{% endif %}{% endfor %}</ul>
       </div>
     </article>
     <article>
       <div class="work-meta">
         <h3>HTC</h3>
-        <p class="work-location">Shanghai, China</p>
+        <p class="work-location" data-i18n-zh="中国 · 上海">Shanghai, China</p>
         <div class="work-role">
-          <p class="role">Senior Software Engineer</p>
-          <p class="work-date">Jul 2015 – Dec 2017</p>
+          <p class="role" data-i18n-zh="高级软件工程师">Senior Software Engineer</p>
+          <p class="work-date" data-i18n-zh="2015年7月 – 2017年12月">Jul 2015 – Dec 2017</p>
         </div>
       </div>
       <div class="work-body">
-        <p>Developed sensing and low-power firmware for HTC VIVE VR on STM32 and FreeRTOS, and built diagnostics for Qualcomm and MediaTek smartphones.</p>
+        <p data-i18n-zh="基于 STM32 与 FreeRTOS 为 HTC VIVE VR 开发传感与低功耗固件，并为高通和联发科智能手机平台构建诊断工具。">Developed sensing and low-power firmware for HTC VIVE VR on STM32 and FreeRTOS, and built diagnostics for Qualcomm and MediaTek smartphones.</p>
         {% assign htc_study = case_studies | where: 'employer', 'HTC' | first %}
-        <ul class="case-links"><li><a href="{{ htc_study.url | relative_url }}">{{ htc_study.title | escape }} ↗</a></li></ul>
+        <ul class="case-links"><li><a href="{{ htc_study.url | relative_url }}"{% if htc_study.title_zh %} data-i18n-zh="{{ htc_study.title_zh | escape }} ↗"{% endif %}>{{ htc_study.title | escape }} ↗</a></li></ul>
       </div>
     </article>
     <article>
       <div class="work-meta">
-        <h3>ArcherMind Technology</h3>
-        <p class="work-location">Shanghai, China</p>
+        <h3 data-i18n-zh="诚迈科技 (ArcherMind)">ArcherMind Technology</h3>
+        <p class="work-location" data-i18n-zh="中国 · 上海">Shanghai, China</p>
         <div class="work-role">
-          <p class="role">Software Engineer</p>
-          <p class="work-date">Mar 2014 – May 2015</p>
+          <p class="role" data-i18n-zh="软件工程师">Software Engineer</p>
+          <p class="work-date" data-i18n-zh="2014年3月 – 2015年5月">Mar 2014 – May 2015</p>
         </div>
       </div>
       <div class="work-body">
-        <p>Delivered five or more Android integrations for Intel automotive systems across telephony, audio, storage, and boot.</p>
+        <p data-i18n-zh="为英特尔车载系统交付 5 项以上 Android 集成项目，覆盖通信、音频、存储与系统启动模块。">Delivered five or more Android integrations for Intel automotive systems across telephony, audio, storage, and boot.</p>
       </div>
     </article>
     <article>
       <div class="work-meta">
-        <h3>Jiangsu Radio Factory</h3>
-        <p class="work-location">Nanjing, China</p>
+        <h3 data-i18n-zh="江苏无线电厂">Jiangsu Radio Factory</h3>
+        <p class="work-location" data-i18n-zh="中国 · 南京">Nanjing, China</p>
         <div class="work-role">
-          <p class="role">Embedded Software Engineer</p>
-          <p class="work-date">Jun 2011 – Aug 2013</p>
+          <p class="role" data-i18n-zh="嵌入式软件工程师">Embedded Software Engineer</p>
+          <p class="work-date" data-i18n-zh="2011年6月 – 2013年8月">Jun 2011 – Aug 2013</p>
         </div>
       </div>
       <div class="work-body">
-        <p>Developed embedded drivers and C++ instrumentation applications on TI OMAP3530 and Windows CE.</p>
+        <p data-i18n-zh="基于 TI OMAP3530 与 Windows CE 平台开发嵌入式驱动及 C++ 仪器仪表应用软件。">Developed embedded drivers and C++ instrumentation applications on TI OMAP3530 and Windows CE.</p>
       </div>
     </article>
   </div>
 </section>
 
 <section class="band" id="skills"><div class="wrap section split">
-  <h2>Skills</h2>
+  <h2 data-i18n-zh="核心技能">Skills</h2>
   <div class="skills-grid">
-    <article><h3>AI Strategy &amp; Business</h3><p>AI technology strategy; emerging technology assessment; technology-to-business translation; AI use-case evaluation; market &amp; competitive analysis; product strategy; financial analysis; data-driven decision-making.</p></article>
-    <article><h3>Technical Leadership</h3><p>Engineering management; cross-functional leadership; customer-facing technical engagement; technical roadmap planning; root-cause analysis; complex problem solving; mentoring and resource allocation.</p></article>
-    <article><h3>Software &amp; Systems</h3><p>C/C++, Python; Linux, Android; embedded systems; Qualcomm &amp; MediaTek &amp; Intel platforms; system architecture; sensors &amp; IoT; CI/CD; Git.</p></article>
+    <article><h3 data-i18n-zh="AI 战略与商业">AI Strategy &amp; Business</h3><p data-i18n-zh="AI 技术战略；新兴技术评估；技术到商业转化；AI 用例评估；市场与竞争分析；产品战略；财务分析；数据驱动决策。">AI technology strategy; emerging technology assessment; technology-to-business translation; AI use-case evaluation; market &amp; competitive analysis; product strategy; financial analysis; data-driven decision-making.</p></article>
+    <article><h3 data-i18n-zh="技术领导力">Technical Leadership</h3><p data-i18n-zh="工程管理；跨职能团队领导；面向客户的技术沟通；技术路线图规划；根因分析；复杂问题解决；团队辅导与资源配置。">Engineering management; cross-functional leadership; customer-facing technical engagement; technical roadmap planning; root-cause analysis; complex problem solving; mentoring and resource allocation.</p></article>
+    <article><h3 data-i18n-zh="软件与系统">Software &amp; Systems</h3><p data-i18n-zh="C/C++、Python；Linux、Android；嵌入式系统；高通、联发科与英特尔平台；系统架构；传感器与物联网；CI/CD；Git。">C/C++, Python; Linux, Android; embedded systems; Qualcomm &amp; MediaTek &amp; Intel platforms; system architecture; sensors &amp; IoT; CI/CD; Git.</p></article>
   </div>
 </div></section>
 
 <section class="wrap section" id="education">
-  <h2>Education</h2>
+  <h2 data-i18n-zh="教育背景">Education</h2>
   <div class="education-grid">
-    <article><p class="eyebrow">Jul 2026 – Jul 2027 (expected)</p><h3>Nanyang Technological University</h3><p class="role">Master of Business Administration · Nanyang Business School</p></article>
-    <article><p class="eyebrow">Sep 2007 – Jun 2011</p><h3>Hebei GEO University</h3><p class="role">BSc, Electronic Information Engineering</p></article>
+    <article><p class="eyebrow" data-i18n-zh="2026年7月 – 2027年7月（预计）">Jul 2026 – Jul 2027 (expected)</p><h3 data-i18n-zh="新加坡南洋理工大学">Nanyang Technological University</h3><p class="role" data-i18n-zh="工商管理硕士（MBA） · 南洋商学院">Master of Business Administration · Nanyang Business School</p></article>
+    <article><p class="eyebrow" data-i18n-zh="2007年9月 – 2011年6月">Sep 2007 – Jun 2011</p><h3 data-i18n-zh="河北地质大学">Hebei GEO University</h3><p class="role" data-i18n-zh="理学学士 · 电子信息工程">BSc, Electronic Information Engineering</p></article>
   </div>
 </section>
 
 <section class="wrap section section-divided" id="practice">
-  <h2>AI Practice</h2>
+  <h2 data-i18n-zh="AI 实践">AI Practice</h2>
   <div class="skills-grid practice-grid">
     <article class="practice-card-interactive">
       <a class="practice-card-link" href="#personal-ai-insights">
-        <h3>AI Infrastructure Study and Industry Outlook</h3>
-        <ul class="practice-list">
+        <h3 data-i18n-zh="AI 基础设施研究与行业展望">AI Infrastructure Study and Industry Outlook</h3>
+        <ul class="practice-list" data-lang-block="en">
           <li>Spent over a year independently studying the five-layer AI stack, from data centre power and cooling to chips, cloud infrastructure, models and applications. Focused on compute, memory and networking while following developments in open- and closed-weight LLMs and world models. Compared investment bank research and analysis from SemiAnalysis and SemiWiki with insights from Singapore and Chinese tech events, conversations with practitioners, and hands-on AI work.</li>
           <li>Applied MBA frameworks for competitive positioning, customer segmentation and growth strategy to cloud, edge and on-device AI. Examined how workload requirements, hardware and software compatibility, and deployment costs shape customer adoption and infrastructure demand. Used financial models to evaluate companies across the AI value chain.</li>
           <li>Published <em>AI in Perspective</em> and <em>The Five-Layer AI Cake</em> on LinkedIn and my portfolio website, exploring how lower inference costs could increase compute demand and how Qualcomm could extend its mobile ecosystem into edge and physical AI, how AMD competes with Nvidia in the AI accelerator market. Presented the AI value chain to my MBA cohort.</li>
         </ul>
+        <ul class="practice-list" data-lang-block="zh">
+          <li>历时一年多独立研究 AI 五层技术栈，覆盖数据中心电力与散热、芯片、云基础设施、模型与应用层；聚焦算力、内存与网络，同时持续跟踪开源与闭源大语言模型及世界模型进展，并将投行研报及 SemiAnalysis、SemiWiki 分析与新加坡及中国科技峰会见闻、一线实践者交流和亲手 AI 实践相互印证。</li>
+          <li>将 MBA 的竞争定位、客户细分与增长战略框架应用于云端、边缘及端侧 AI，分析工作负载需求、软硬件兼容性与部署成本如何影响客户采用和基础设施需求，并运用财务模型评估 AI 产业链上下游企业。</li>
+          <li>在 LinkedIn 与个人网站发表《AI 洞察与视角》及《AI 五层架构蛋糕》系列文章，探讨推理成本下降如何拉动算力需求、高通如何将移动生态延伸至边缘与物理 AI、以及 AMD 如何在 AI 加速器市场与 Nvidia 竞争，并向 MBA 同班同学系统分享了 AI 价值链。</li>
+        </ul>
       </a>
     </article>
     <article>
-      <h3>RydeResolve | Tencent Cloud Hackathon Singapore 2026</h3>
-      <p>I built a multi-agent prototype for ride-hailing disputes. Agents assessed trip evidence, rules governed refunds, and uncertain cases went to human review.</p>
-      <p class="card-action"><a href="https://github.com/sprindy/ryderesolve-vision5">View RydeResolve on GitHub ↗</a></p>
+      <h3 data-i18n-zh="RydeResolve | 2026 腾讯云新加坡黑客松">RydeResolve | Tencent Cloud Hackathon Singapore 2026</h3>
+      <p data-i18n-zh="构建了面向网约车纠纷处理的多智能体原型系统：智能体自动核查行程证据，规则引擎判定退款方案，不确定案例自动转交人工审核。">I built a multi-agent prototype for ride-hailing disputes. Agents assessed trip evidence, rules governed refunds, and uncertain cases went to human review.</p>
+      <p class="card-action"><a href="https://github.com/sprindy/ryderesolve-vision5" data-i18n-zh="在 GitHub 查看 RydeResolve ↗">View RydeResolve on GitHub ↗</a></p>
     </article>
     <article>
-      <h3>Certifications and Training</h3>
+      <h3 data-i18n-zh="认证与培训">Certifications and Training</h3>
       <ul class="practice-list">
-        <li>Microsoft Certified: Azure AI Fundamentals (AI-900)</li>
-        <li>LinkedIn Learning: Model Context Protocol (MCP): Hands-On with Agentic AI</li>
-        <li>LinkedIn Learning: Build with AI: Creating AI Agents with OpenAI’s Responses API</li>
+        <li data-i18n-zh="微软认证：Azure AI 基础知识（AI-900）">Microsoft Certified: Azure AI Fundamentals (AI-900)</li>
+        <li data-i18n-zh="LinkedIn Learning：模型上下文协议（MCP）与智能体 AI 实战">LinkedIn Learning: Model Context Protocol (MCP): Hands-On with Agentic AI</li>
+        <li data-i18n-zh="LinkedIn Learning：使用 OpenAI Responses API 构建 AI 智能体">LinkedIn Learning: Build with AI: Creating AI Agents with OpenAI’s Responses API</li>
       </ul>
     </article>
   </div>
@@ -170,41 +184,41 @@ layout: default
 
 <section class="blog-band" id="blog"><div class="wrap section">
   <div class="section-head">
-    <h2>Perspective</h2>
-    <button type="button" class="button" popovertarget="perspective-signup">Subscribe</button>
+    <h2 data-i18n-zh="深度视角">Perspective</h2>
+    <button type="button" class="button" popovertarget="perspective-signup" data-i18n-zh="订阅更新">Subscribe</button>
   </div>
   <div popover="auto" id="perspective-signup" class="subscribe-popover" role="dialog" aria-labelledby="perspective-signup-title">
     <div class="subscribe-popover-head">
-      <strong id="perspective-signup-title">Get new posts by email</strong>
-      <button type="button" class="popover-close" aria-label="Close signup window" popovertarget="perspective-signup" popovertargetaction="hide">×</button>
+      <strong id="perspective-signup-title" data-i18n-zh="通过邮件订阅新文章">Get new posts by email</strong>
+      <button type="button" class="popover-close" aria-label="Close signup window" data-aria-label-zh="关闭订阅窗口" popovertarget="perspective-signup" popovertargetaction="hide">×</button>
     </div>
     <form class="perspective-subscribe" action="https://api.follow.it/subscription-form/Sm1iNzI3R09vai9IeS9rcGJjbVIranJFR05yL0NMYXhEVFRKcXhSQ21HVCt6OXFOa043SzNZNzYwOWpnNVRxbnVIdm5sSWcvWCtZOHdINE5hS1lyYyt4UUpMMWJ5R216ei9yOUlWSlB4TGRoS3lPNFB0ZFZKZGI1RGRDczBBQW58OXJoa1R3ZEpxT0VRUU44NUU1Mml6RkpjVythbUFZZ2VSMjQ5WGgxc2UzUT0=/8" method="post">
       <div class="subscribe-row">
-        <input id="perspective-email" autofocus aria-label="Email address" name="email" type="email" required autocomplete="email" placeholder="Email address" aria-describedby="subscribe-note">
-        <button type="submit" class="button">Subscribe</button>
+        <input id="perspective-email" autofocus aria-label="Email address" data-aria-label-zh="电子邮箱" name="email" type="email" required autocomplete="email" placeholder="Email address" data-placeholder-zh="电子邮箱地址" aria-describedby="subscribe-note">
+        <button type="submit" class="button" data-i18n-zh="订阅">Subscribe</button>
       </div>
-      <small id="subscribe-note">follow.it uses your email address to send new posts. Check your inbox to confirm.</small>
+      <small id="subscribe-note" data-i18n-zh="follow.it 将使用您的邮箱发送新文章推送，请查收邮件以确认订阅。">follow.it uses your email address to send new posts. Check your inbox to confirm.</small>
     </form>
   </div>
   <div class="series-groups">
     <div class="series-group" id="personal-ai-insights">
-      <h3>Personal AI Infrastructure Research Insights</h3>
+      <h3 data-i18n-zh="个人 AI 基础设施研究洞察">Personal AI Infrastructure Research Insights</h3>
       <ul class="series">
         {% for series in site.data.series %}
           {% assign posts = site.posts | where: 'series', series.slug %}
           <li>{% if posts.size > 0 %}
             {% assign series_path = '/blog/' | append: series.slug | append: '/' %}
-            <a href="{{ series_path | relative_url }}">{{ series.name | escape }} <span aria-hidden="true">↗</span></a>
-          {% else %}{{ series.name | escape }}{% endif %}</li>
+            <a href="{{ series_path | relative_url }}"><span class="series-label"{% if series.name_zh %} data-i18n-zh="{{ series.name_zh | escape }}"{% endif %}>{{ series.name | escape }}</span> <span aria-hidden="true">↗</span></a>
+          {% else %}<span{% if series.name_zh %} data-i18n-zh="{{ series.name_zh | escape }}"{% endif %}>{{ series.name | escape }}</span>{% endif %}</li>
         {% endfor %}
       </ul>
     </div>
     <div class="series-group">
-      <h3>Industry Trends and Practitioner Insights</h3>
+      <h3 data-i18n-zh="行业趋势与实践者洞察">Industry Trends and Practitioner Insights</h3>
       <ul class="series">
-        <li><a href="{{ '/blog/technology-it/' | relative_url }}">Technology (IT, Software Engineering, Cybersecurity, Hardware/Chip Design) <span aria-hidden="true">↗</span></a></li>
-        <li><a href="{{ '/blog/finance-fintech/' | relative_url }}">Finance (Fintech) <span aria-hidden="true">↗</span></a></li>
-        <li><a href="{{ '/blog/marketing/' | relative_url }}">Marketing <span aria-hidden="true">↗</span></a></li>
+        <li><a href="{{ '/blog/technology-it/' | relative_url }}"><span class="series-label" data-i18n-zh="科技（IT、软件工程、网络安全、硬件与芯片设计）">Technology (IT, Software Engineering, Cybersecurity, Hardware/Chip Design)</span> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="{{ '/blog/finance-fintech/' | relative_url }}"><span class="series-label" data-i18n-zh="金融（金融科技）">Finance (Fintech)</span> <span aria-hidden="true">↗</span></a></li>
+        <li><a href="{{ '/blog/marketing/' | relative_url }}"><span class="series-label" data-i18n-zh="市场营销">Marketing</span> <span aria-hidden="true">↗</span></a></li>
       </ul>
     </div>
   </div>
@@ -212,26 +226,26 @@ layout: default
 
 <section class="band" id="hobbies"><div class="wrap section split">
   <div class="split-head">
-    <h2>Personal</h2>
-    <p class="case-links"><a href="https://www.instagram.com/sprindy.liu/">Follow me on Instagram ↗</a></p>
+    <h2 data-i18n-zh="个人生活">Personal</h2>
+    <p class="case-links"><a href="https://www.instagram.com/sprindy.liu/" data-i18n-zh="在 Instagram 关注我 ↗">Follow me on Instagram ↗</a></p>
   </div>
   <div class="skills-grid">
     <article class="practice-card-interactive hobby-card-water">
       <a class="practice-card-link" href="{{ '/personal/water-sports/' | relative_url }}">
-        <h3>Water sports <span aria-hidden="true">↗</span></h3>
-        <p>I enjoy swimming, surfing, paddleboarding, and kayaking. I also scuba dive and hold PADI Open Water Diver and Advanced Open Water Diver certifications.</p>
+        <h3><span class="card-title-text" data-i18n-zh="水上运动">Water sports</span> <span aria-hidden="true">↗</span></h3>
+        <p data-i18n-zh="我热爱游泳、冲浪、桨板与皮划艇，也喜欢水肺潜水，持有 PADI 开放水域潜水员与进阶开放水域潜水员证书。">I enjoy swimming, surfing, paddleboarding, and kayaking. I also scuba dive and hold PADI Open Water Diver and Advanced Open Water Diver certifications.</p>
       </a>
     </article>
     <article class="practice-card-interactive hobby-card-racket">
       <a class="practice-card-link" href="{{ '/personal/racket-sports/' | relative_url }}">
-        <h3>Racket sports <span aria-hidden="true">↗</span></h3>
-        <p>I play table tennis, pickleball, tennis, badminton, and squash. From 2021 to 2025, I organized a badminton club.</p>
+        <h3><span class="card-title-text" data-i18n-zh="球拍运动">Racket sports</span> <span aria-hidden="true">↗</span></h3>
+        <p data-i18n-zh="我打乒乓球、匹克球、网球、羽毛球和壁球。2021 年至 2025 年期间，我曾组织运营一家羽毛球俱乐部。">I play table tennis, pickleball, tennis, badminton, and squash. From 2021 to 2025, I organized a badminton club.</p>
       </a>
     </article>
     <article class="practice-card-interactive hobby-card-other">
       <a class="practice-card-link" href="{{ '/personal/other-interests/' | relative_url }}">
-        <h3>Other interests <span aria-hidden="true">↗</span></h3>
-        <p>I enjoy playing Frisbee, hiking, skiing, and skateboarding. I also enjoy photography.</p>
+        <h3><span class="card-title-text" data-i18n-zh="其他兴趣">Other interests</span> <span aria-hidden="true">↗</span></h3>
+        <p data-i18n-zh="我喜欢飞盘、徒步、滑雪和滑板，同时也热爱摄影。">I enjoy playing Frisbee, hiking, skiing, and skateboarding. I also enjoy photography.</p>
       </a>
     </article>
   </div>

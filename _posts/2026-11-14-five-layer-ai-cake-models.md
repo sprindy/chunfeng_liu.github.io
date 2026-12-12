@@ -1,13 +1,19 @@
 ---
 layout: article
 title: "The Five-Layer AI Cake — Layer 4: Models, the “Brains” 🧠"
+title_zh: "AI 五层架构蛋糕 — 第 4 层：模型，AI 的“大脑” 🧠"
 date: 2026-11-14 18:07:00 +0800
 series: five-layer-ai-cake
 topic: The Five-Layer AI Cake
+topic_zh: "AI 五层架构蛋糕"
 reading_layout: true
 reading_label: The Five-Layer AI Cake · Layer 4
+reading_label_zh: "AI 五层架构蛋糕 · 第 4 层"
 reading_title: Models, the “Brains” 🧠
+reading_title_zh: "模型，AI 的“大脑” 🧠"
 description: "How falling inference costs, model benchmarks, and adoption data shape the choice of a language model."
+description_zh: "推理成本下降、模型基准测试与实际使用数据，如何共同影响语言模型的选型。"
+zh_include: zh/posts/2026-11-14-five-layer-ai-cake-models.md
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

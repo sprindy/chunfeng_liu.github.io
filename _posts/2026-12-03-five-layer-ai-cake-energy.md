@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: The Five-Layer AI Cake · Layer 1
 reading_title: Energy
 description: "The chips have arrived. Can the grid deliver enough power to switch them on?"
+title_zh: "AI 五层架构蛋糕 — 第一层 | 能源"
+topic_zh: "AI 五层架构蛋糕"
+reading_label_zh: "AI 五层架构蛋糕 · 第一层"
+reading_title_zh: "能源"
+description_zh: "芯片已经到位，电网能提供足够的电力把它们点亮吗？"
+zh_include: "zh/posts/2026-12-03-five-layer-ai-cake-energy.md"
 ---
 
 **Imagine the servers have arrived, the racks are installed, and the model is ready. How many racks can you actually switch on?**

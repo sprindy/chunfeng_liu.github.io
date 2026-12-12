@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: AI Jargon 101 · Episode 7
 reading_title: "ML, DL, RL… and now RSI. 🧠"
 description: "How machine learning, deep learning, and reinforcement learning relate, and where recursive self-improvement fits."
+title_zh: "AI 术语 101 — 第 7 期：ML、DL、RL……现在还有 RSI。🧠"
+description_zh: "机器学习、深度学习和强化学习之间是什么关系，递归自我改进（RSI）又处在什么位置。"
+topic_zh: "AI 术语 101"
+reading_label_zh: "AI 术语 101 · 第 7 期"
+reading_title_zh: "ML、DL、RL……现在还有 RSI。🧠"
+zh_include: "zh/posts/2026-11-14-ml-dl-rl-and-rsi.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

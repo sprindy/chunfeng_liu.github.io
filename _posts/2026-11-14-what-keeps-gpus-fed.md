@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: AI Jargon 101 · Episode 8
 reading_title: "GPUs get the attention. But what keeps them fed? 🧠"
 description: "How SRAM, HBM, DDR, and storage work together to keep AI accelerators supplied with data."
+title_zh: "AI 术语 101 — 第 8 期：GPU 备受瞩目，但究竟是什么在“喂饱”它们？🧠"
+description_zh: "SRAM、HBM、DDR 和存储设备如何协同工作，持续为 AI 加速器供给数据。"
+topic_zh: "AI 术语 101"
+reading_label_zh: "AI 术语 101 · 第 8 期"
+reading_title_zh: "GPU 备受瞩目，但究竟是什么在“喂饱”它们？🧠"
+zh_include: "zh/posts/2026-11-14-what-keeps-gpus-fed.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

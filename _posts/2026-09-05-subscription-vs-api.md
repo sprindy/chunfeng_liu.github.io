@@ -1,9 +1,13 @@
 ---
 title: "AI Jargon 101 — Episode 1: Subscription vs API"
+title_zh: "AI 术语 101 — 第 1 期：订阅制 vs API"
 description: "An AI subscription works like turning on a tap, while an API lets you build a pipeline that brings AI into your own app."
+description_zh: "AI 订阅就像拧开水龙头，而 API 则让你搭建一条管道，把 AI 能力直接接入自己的应用。"
 topic: AI Jargon 101
+topic_zh: "AI 术语 101"
 series: ai-jargon-101
 date: 2026-09-05 10:25:24 +0800
+zh_include: zh/posts/2026-09-05-subscription-vs-api.md
 ---
 
 ChatGPT subscription and API are not the same thing — even if they can use the same underlying AI model.

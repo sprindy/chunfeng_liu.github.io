@@ -2,8 +2,8 @@
 layout: default
 ---
 <section class="wrap prose{% if page.series == 'ai-in-perspective' %} perspective-index{% endif %}">
-  <a class="perspective-back" href="{{ '/' | relative_url }}#blog">← Blog</a>
-  <header><h1>{{ page.title | escape }}</h1></header>
+  <a class="perspective-back" href="{{ '/' | relative_url }}#blog" data-i18n-zh="← 深度视角">← Blog</a>
+  <header><h1{% if page.title_zh %} data-i18n-zh="{{ page.title_zh | escape }}"{% endif %}>{{ page.title | escape }}</h1></header>
   {% assign posts = site.posts | where: 'series', page.series %}
   {% if page.series == 'ai-jargon-101' or page.series == 'ai-in-perspective' %}
     {% assign posts = posts | reverse %}
@@ -15,32 +15,32 @@ layout: default
         {% assign prefix = 'AI in Perspective #' | append: post.episode | append: ' — ' %}
         <li>
           <a class="perspective-entry" href="{{ post.url | relative_url }}">
-            <span class="eyebrow">Part {{ post.episode }}</span>
-            <span class="perspective-entry-title">{{ post.title | remove_first: prefix | escape }}</span>
-            <span class="perspective-entry-description">{{ post.description | escape }}</span>
+            <span class="eyebrow" data-i18n-zh="第 {{ post.episode }} 篇">Part {{ post.episode }}</span>
+            <span class="perspective-entry-title"{% if post.reading_title_zh %} data-i18n-zh="{{ post.reading_title_zh | escape }}"{% elsif post.title_zh %} data-i18n-zh="{{ post.title_zh | escape }}"{% endif %}>{{ post.title | remove_first: prefix | escape }}</span>
+            <span class="perspective-entry-description"{% if post.description_zh %} data-i18n-zh="{{ post.description_zh | escape }}"{% endif %}>{{ post.description | escape }}</span>
           </a>
         </li>
         {% else %}
         <li>
           <a class="series-entry" href="{{ post.url | relative_url }}">
             {% if page.series == 'ai-jargon-101' and forloop.index <= 4 %}
-              <span class="eyebrow">AI Jargon 101 · Episode {{ post.episode | default: forloop.index }}</span>
+              <span class="eyebrow" data-i18n-zh="AI 术语 101 · 第 {{ post.episode | default: forloop.index }} 期">AI Jargon 101 · Episode {{ post.episode | default: forloop.index }}</span>
             {% elsif post.reading_label %}
-              <span class="eyebrow">{{ post.reading_label | escape }}</span>
+              <span class="eyebrow"{% if post.reading_label_zh %} data-i18n-zh="{{ post.reading_label_zh | escape }}"{% endif %}>{{ post.reading_label | escape }}</span>
             {% endif %}
             {% assign entry_title = post.title %}
             {% if page.series == 'ai-jargon-101' and entry_title contains 'AI Jargon 101 — Episode ' %}
               {% assign episode_prefix = entry_title | split: ':' | first | append: ':' %}
               {% assign entry_title = entry_title | remove_first: episode_prefix | strip %}
             {% endif %}
-            <span class="series-entry-title">{{ entry_title | escape }}</span>
-            {% if post.description %}<span class="series-entry-description">{{ post.description | escape }}</span>{% endif %}
+            <span class="series-entry-title"{% if post.reading_title_zh %} data-i18n-zh="{{ post.reading_title_zh | escape }}"{% elsif post.title_zh %} data-i18n-zh="{{ post.title_zh | escape }}"{% endif %}>{{ entry_title | escape }}</span>
+            {% if post.description %}<span class="series-entry-description"{% if post.description_zh %} data-i18n-zh="{{ post.description_zh | escape }}"{% endif %}>{{ post.description | escape }}</span>{% endif %}
           </a>
         </li>
         {% endif %}
       {% endfor %}
     </ul>
   {% else %}
-    <p>Posts will appear here as they are published.</p>
+    <p data-i18n-zh="文章发布后将显示在这里。">Posts will appear here as they are published.</p>
   {% endif %}
 </section>

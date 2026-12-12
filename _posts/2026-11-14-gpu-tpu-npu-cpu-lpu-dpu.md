@@ -8,6 +8,12 @@ reading_layout: true
 reading_label: AI Jargon 101 · Episode 6
 reading_title: "GPU, TPU, NPU, CPU, LPU, DPU… why so many “PUs”? 🤔"
 description: "What six kinds of processors do, from running general-purpose software to accelerating AI and moving data."
+title_zh: "AI 术语 101 — 第 6 期：GPU、TPU、NPU、CPU、LPU、DPU……为什么有这么多“PU”？🤔"
+description_zh: "六类处理器的分工与定位：从运行通用软件，到加速 AI 计算，再到搬运和保护数据。"
+topic_zh: "AI 术语 101"
+reading_label_zh: "AI 术语 101 · 第 6 期"
+reading_title_zh: "GPU、TPU、NPU、CPU、LPU、DPU……为什么有这么多“PU”？🤔"
+zh_include: "zh/posts/2026-11-14-gpu-tpu-npu-cpu-lpu-dpu.md"
 ---
 
 <div class="perspective-contents" role="navigation" aria-label="On this page">

@@ -2,6 +2,9 @@
 title: How AI Agents Are Changing Finance Workflows
 description: The Agentic Shift in Finance · Agentic AI Club · 18 November 2026
 series: finance-fintech
+title_zh: "AI Agent 如何重塑金融工作流"
+description_zh: "金融业的 Agentic 转型 · Agentic AI Club · 2026 年 11 月 18 日"
+zh_include: "zh/posts/2026-11-25-how-ai-agents-are-changing-finance-workflows.md"
 ---
 ![Event poster for The Agentic Shift in Finance]({{ '/assets/images/agentic-shift-finance/poster.webp' | relative_url }})
 
