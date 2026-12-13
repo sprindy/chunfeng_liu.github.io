@@ -12,7 +12,7 @@ zh_include: zh/posts/2026-08-24-navigating-the-media-universe.md
 
 Notes from *Navigating the Media Universe: Functions, Frameworks and what AI changes for marketers* by Rajesh Sheshadri (Nanyang Technological University).
 
-![Evolution of online retail from web storefronts through mobile, social and conversational commerce to agentic commerce.]({{ '/assets/images/evolution-of-online-retail.webp' | relative_url }})
+![Evolution of online retail from web storefronts through mobile, social and conversational commerce to agentic commerce.]({{ '/assets/images/evolution-of-online-retail.jpg' | relative_url }})
 
 ## 1. The Whole System: 4 Functions and 1 Fixed Ceiling
 

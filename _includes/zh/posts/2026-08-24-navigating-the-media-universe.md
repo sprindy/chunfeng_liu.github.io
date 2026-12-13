@@ -1,6 +1,6 @@
 本文整理自南洋理工大学（Nanyang Technological University）Rajesh Sheshadri 的分享《*探索媒体宇宙：核心职能、分析框架，以及 AI 为营销人员带来的变革*》（*Navigating the Media Universe: Functions, Frameworks and what AI changes for marketers*）的笔记。
 
-![在线零售的演进：从网页店铺，历经移动电商、社交电商与对话式电商，走向智能体电商（Agentic Commerce）。]({{ '/assets/images/evolution-of-online-retail.webp' | relative_url }})
+![在线零售的演进：从网页店铺，历经移动电商、社交电商与对话式电商，走向智能体电商（Agentic Commerce）。]({{ '/assets/images/evolution-of-online-retail.jpg' | relative_url }})
 
 ## 1. 整体系统：4 项核心职能与 1 个固定天花板
 
